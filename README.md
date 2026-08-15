@@ -29,7 +29,7 @@ Each protocol answers one question:
 ## Design principles
 
 - **Abstract → executable**：每一个理念都写成可执行的规则（分级响应、条款、流程），不做空谈
-- **Compliance-first**：全部条款已对照 2026 年中国现行法校准（《个保法》《未保法》《密码法》《公司法》《精神卫生法》等）
+- **Compliance-aware**：关键条款在设计中已对照中国现行法（2026 年检索：个保法/未保法/密码法/公司法/精神卫生法等）标注依据；本仓库是理念设计文档，不构成法律意见，落地执行请咨询专业律师
 - **Open, not naive**：开放协议与闭源保险箱的边界清晰（详见 SDSP §8）
 - **Failure-friendly**：错误是数据不是污点（详见蒸馏方法论）
 
