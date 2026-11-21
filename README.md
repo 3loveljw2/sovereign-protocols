@@ -37,6 +37,12 @@ Each protocol answers one question:
 
 CC BY 4.0 — share and adapt freely, attribute the author.
 
+## Appendix · 哲学附录
+
+| 文档 | 说明 |
+|---|---|
+| [验证权论纲](panama-verification-right-thesis.md) | The Verification Right Thesis — 知识的可信度 = 可外部验证性；认知主权 = 保留回查能力的权利。基于 2026 巴拿马计划案例的哲学论证，CSG 的论证核心 |
+
 ## Related
 
 - [self-evolving-agent](https://github.com/3loveljw2/self-evolving-agent) — the memory framework where the distillation methodology runs
