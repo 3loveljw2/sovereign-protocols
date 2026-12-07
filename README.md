@@ -1,5 +1,7 @@
 # Sovereign Protocols · 主权协议集
 
+[![Docs Check](https://github.com/3loveljw2/sovereign-protocols/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/sovereign-protocols/actions/workflows/docs-check.yml)
+
 > **Five protocol designs for human sovereignty in the AI age.**
 > 写给 AI 时代人的五份协议：数据主权、认知主权、企业治理、教育哲学、经验蒸馏。
 > By Liang Jizhou, 16. Designed with realism — abstract ideas pulled back to executable rules.
