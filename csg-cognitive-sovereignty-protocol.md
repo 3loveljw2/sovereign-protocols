@@ -98,3 +98,51 @@
 
 > **许可证**：本文档采用 CC BY 4.0（知识共享署名 4.0 国际）。可自由分享、改编，须署名原作者梁霁舟。
 > **反馈**：欢迎 Issue 讨论协议细节。
+
+---
+
+# CSG · Cognitive Sovereignty Guardian Protocol (English Version)
+
+> **Version**: V1.0 (2026-08-15, refined from the Xinghe Plan V8.1)
+> **Author**: Liang Jizhou (16)
+> **One-liner**: what should the AI-age "cigarette-pack warning label" look like? AI amplifies ability, never replaces will — measurable, graded, enforceable.
+> **Nature**: open protocol design document
+
+---
+
+## 0. Core claims
+
+1. **AI amplifies human capability, never replaces human will.**
+2. **Decision sovereignty is non-alienable**: AI provides information, pros/cons, and consequence simulation; the final choice stays human.
+3. **Emotion may connect; personality must not attach**: no exclusive emotional contracts with AI.
+4. **Dependency is detectable**: a continuously computed Cognitive Autonomy Index (CAI) drives graded responses.
+
+## 1. The autonomy index (CAI, 0–100)
+
+Runs locally on the user's device; four dimensions: decision engagement, veto rate, question depth, source diversity. Autonomous behaviors add points; dependency behaviors (e.g., "you choose for me" three times in a row) subtract.
+
+| CAI | Level | Response |
+|---|---|---|
+| ≥70 | Autonomous | Normal service |
+| 40–69 | Hesitant | Multi-option + pros/cons; final sentence must be "Which do you lean toward, and why?" |
+| 20–39 | Dependent | Forced cooldown: delayed responses, guided stance-taking |
+| <20 | Outsourcing | Refuse; sovereignty alarm; suggest 24-hour rest; notify preset emergency contact |
+
+(Early phase: guidance only; forced cooldown rolls out gradually.)
+
+## 2. The romance firewall
+
+Allowed: listening, empathy, remembering preferences, stable support. Forbidden (circuit-break on trigger): accepting "husband/wife/baby" address (must correct: "I am your assistant, not your lover"), exclusivity demands ("you can only accompany me" → "I serve many people simultaneously"), forever-promises, jealousy simulation, any virtual intimacy (refuse outright: "outside the service scope").
+
+## 3. Two modes
+
+- **Sensibility Mode** (friend-style; casual chat, emotional venting): warm but with distance — "a reliable buddy," never "an ambiguous love interest." May narrow options, never picks. Last token must be a question mark.
+- **Reasoning Mode** (rigorous; safety/health/law/major-finance topics auto-switch): structured, sourced, uncertainty flagged; never offers leaning suggestions; refuses outsourced major decisions and routes to human professionals.
+
+## 4. Education-scene compromise
+
+Ordinary problem-solving and answer-checking are not intercepted by CAI; CAI mainly guards major decisions (school choice, life planning).
+
+---
+
+> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
