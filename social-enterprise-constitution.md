@@ -103,3 +103,86 @@
 
 > **许可证**：本文档采用 CC BY 4.0。可自由分享、改编，须署名原作者梁霁舟。
 > **参考**：华为 TUP、卫报 Scott Trust、Patagonia Purpose Trust、宜家/诺和诺德基金会、B Corp 共益企业——本宪法与这些先例同源，但在"五层股权+使命锁定+零融资"的完整拼图上做了独立组合。
+
+---
+
+# Social Enterprise Constitution (English Version)
+
+> **Version**: V1.0 (2026-08-15, refined from the Xinghe Plan V8.1)
+> **Author**: Liang Jizhou (16)
+> **One-liner**: proof that a trillion-yuan enterprise can grow fully independently of IPO exits — "slow money + profit reinvestment" works in hard tech.
+> **Nature**: governance design document (open reference)
+
+---
+
+## 0. Premise commitments (absolute forbidden zone, written into the charter)
+
+**Never go public, never backdoor-list, never accept venture capital, never cede strategic veto power to any investor.**
+
+No debt-fueled expansion, no bank loans for M&A, no cross-industry speculation (real estate/stocks/crypto).
+
+## 1. Star-Map equity system (five layers)
+
+| Tier | Shareholding | Holder | Powers and obligations |
+|---|---|---|---|
+| Founder layer | 15–20% | Founder | Strategic veto (IPO/acquisition/liquidation, core SDSP clause changes, full-decryption transfer) |
+| Core founding team | 15–20% | Cofounders/CTO/CFO/Chief Architect | Subsidiary board seats, tech-route decision, 8–10y vesting, group repurchase on exit |
+| Employee profit-sharing platform | 40–50% | All employees | Economic rights (dividends) + voting on daily operations; restricted on strategy; base points after 1 year, full after 3 |
+| User trust | 10–15% | User reps + independent experts + public-welfare figures | No direct dividends; oversight: protocol audits, special investigations, equity freezes. A never-listed, never-transferred ballast |
+| Public-welfare reserve | 5–10% | Data Sovereignty Relief Foundation | Proceeds to legal aid, western education, cryptography research; only grows |
+
+**Dividends**: of after-tax distributable profit (after statutory reserve), 50% must be distributed (employees 30% + charity + founder return) — full retention forbidden.
+
+## 2. Five-Cut Allocation (financial constitution)
+
+Every year, immutable ratios of distributable profit:
+
+| Cut | Ratio | Purpose | Iron rule |
+|---|---|---|---|
+| 1 | 10% | Emergency reserve (reservoir) | Stops at 12 months' operating cost; if below 6 months, dividends freeze until refilled — founder included |
+| 2 | 15% | Medicinal-herb base fund | Dedicated; unspent rolls over — never spent carelessly |
+| 3 | 25% | R&D and stabilization | Unused rolls into war-readiness fund, **never moved to bonuses** |
+| 4 | 30% | Employee profit sharing | By points × performance; base salary paid in full, sharing is extra |
+| 5 | 10% | Charity | Legal aid, western education, cryptography research |
+| Founder return | 10% | Matching founder stake | Reasonable share of the 50% pool |
+
+**Personal relief**: employee or immediate family major misfortune → 70% reimbursed, 30% as interest-free internal debt repaid at 1% of monthly salary; written off on departure.
+
+## 3. Mission Lock (intergenerational governance)
+
+Problem: after the founder's passing, how to stop successors from going rogue?
+
+1. **Equity stratification**: descendants hold income shares only (dividends + information), **no strategic votes**; management entry by normal recruitment.
+2. **Strategic veto permanently held by a 7-member Mission Council**: 3 first-generation guardians (external, 20-year terms), 2 user representatives (5-year), 2 independent experts (5-year). Powers: absolute veto on listing / core-clause changes / decryption transfer / purpose-clause amendment; nomination over CEO/CFO/CTO; derivative lawsuits.
+3. **Legal codification**: purpose clause in the charter; a **Founding-Heart Foundation** holding 1% of parent Class A shares may bring derivative lawsuits under the Company Law.
+4. **Chief Guardian**: non-management, appointed by the council, may suspend board resolutions violating the mission.
+5. **Descendants' passive veto**: a mission-clause amendment can be delayed one vote by descendants, triggering an all-hands referendum.
+6. **Family trust manages only dividend cash flow, never equity control.**
+
+## 4. Four iron chains (control structure)
+
+1. Absolute majority + dual-class (≥67% of each subsidiary, all Class A ten-vote shares; group voting >95%).
+2. Rigid charter clauses (group veto; subsidiary CEO/CFO/legal appointments need approval; majors reported upward; no independent subsidiary listing/financing).
+3. Agreement control network (exclusive service + tech cut-off right, voting entrustment, equity pledge, non-compete capped at two years).
+4. Personnel-and-funds dual hubs (CFO/legal dispatched by group; daily cash sweep).
+
+## 5. Persona-mixing firewall
+
+Cash pool as entrusted loans at fair interest with invoices; CFO dual-track assessment; brand licensing at 0.5% of revenue; all intra-group services at fair market price, contracted and invoiced.
+
+## 6. Decision and fault-tolerance design
+
+- **Shangxing AI (board's N+1 seat)**: 72-hour delay advice, algorithmic veto suggestion, **anti-consensus proposal power** (unanimous human votes force a Dissenting Opinion), small-meeting power — "when everyone agrees, one voice must say: wait, look again."
+- **Emergency takeover**: five-person task force freezes board power, up to 90 days, four disposal options.
+- **Budget + traffic lights**: within budget autonomous; off-budget tiered approval (500k/2M/board); 24-hour emergency green channel.
+- **Mandatory pilot-testing**: small-scale validation before full rollout — "pilot → full generation → four-level scanning."
+- **Human-un-tamable fault tolerance**: redundancy and backstops for any link executed by humans (stores, cooperatives, faculty, parents).
+
+## 7. Investment discipline (StarOrbit)
+
+Minority stakes only (5–30%), no blacklisting on failure, no betting agreements. Regional pricing with written justification. Decision power stays human: AI advises, never decides.
+
+---
+
+> **License**: CC BY 4.0.
+> **References**: Huawei TUP, the Guardian's Scott Trust, Patagonia's Purpose Trust, the Ingka/Novo Nordisk foundations, B Corp — this constitution is kin to those precedents but independently combines "five-layer equity + mission lock + zero financing" into a complete puzzle.
