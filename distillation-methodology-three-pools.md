@@ -115,3 +115,50 @@
 
 > **许可证**：本文档采用 CC BY 4.0。可自由分享、改编，须署名原作者梁霁舟。
 > **关联**：trace-dig-method（溯源深挖法）是本方法论的研究侧；本方法论是执行侧。
+
+---
+
+# Distillation Methodology: Three Pools, One Fingerprint (English Version)
+
+> **Version**: V1.0 (2026-08-15, refined from the Xinghe Plan V8.1)
+> **Author**: Liang Jizhou (16)
+> **One-liner**: why success can't be copied and failure can't be avoided — because we record results, not paths. Every success, failure, and thought process becomes reusable ability.
+> **Nature**: open methodology design document
+
+---
+
+## 0. The problem
+
+Experience dies in three ways: scattered (no reuse), lumped (unsearchable), or never recorded at all. Individuals and organizations keep "re-inventing flat tires."
+
+## 1. The three pools
+
+| Pool | Records | Purpose |
+|---|---|---|
+| **Correct-path pool** | Successful decision chains: what was done, under what conditions, with what result | Reuse: next time a similar situation occurs, take this path directly |
+| **Error-path pool** | Failed attempts + the repair process, tagged with an Error Fingerprint (Type-Hash) | Avoidance: when a similar fingerprint reappears, trigger a warning |
+| **Inference-chain pool** | The reasoning between options: why choose A over B | Meta-cognition: for training judgment, not for copying |
+
+**One fingerprint**: every failure gets a Type-Hash tag (first-time weight decays ×0.9; three occurrences force a rewrite; cumulative trust loss ≥ 7 triggers a circuit break).
+
+## 2. The closed loop
+
+```
+Record (correct + wrong paths as pairs) → distill at N entries
+    → classify (operational / quality / tooling) → route to homes
+    → skill version +1 → next task uses the new version
+```
+
+## 3. Three principles
+
+1. **Append-only**: the archive is a running log — add, never delete.
+2. **Correct/wrong as pairs**: the wrong path is the key to preventing repeats.
+3. **Route by nature**: operational → SOP; quality → review checklist; tooling → environment docs.
+
+## 4. Open boundary
+
+This document open-sources the *framework*; the experience data inside it is private. You can use the framework to distill your own experience without copying anyone's data.
+
+---
+
+> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
