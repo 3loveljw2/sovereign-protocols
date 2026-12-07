@@ -46,3 +46,17 @@
 ## 许可
 
 CC BY 4.0。可以转载、改编、商用，注明出处即可。不需要单独问我。
+
+---
+
+# How to Contribute (English Version)
+
+This repository is a set of **protocol design documents**, not code. The best contribution is not "fix a typo," but:
+
+- **Challenging a clause**: "This rule fails under X conditions."
+- **Point to precedents**: GDPR / SSI / DID / Platform Cooperativism / Patagonia Purpose Trust — cases that have worked or failed.
+- **Pointing out compliance gaps**: which regulation does a clause conflict with (please attach regulation name + article number + original text).
+
+**Please don't contribute**: ideological debate ("should capitalism exist"), purely stylistic rewrites, or "you should build a small product first" (the execution path is already in the Xinghe Plan).
+
+All documents are CC BY 4.0 — contributions must accept the same license.
