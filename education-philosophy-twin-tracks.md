@@ -119,3 +119,46 @@ L1 通过发 100 星尘，L6 通过发 5000 星尘；选修轨道认证按难度
 
 > **许可证**：本文档采用 CC BY 4.0。可自由分享、改编，须署名原作者梁霁舟。
 > **理念源点**：职业教育平权（呼应国家职教改革方向）、去应试化能力认证、人生教育与 2026 年未成年人保护新规同频。
+
+---
+
+# Education Philosophy: Twin Tracks (English Version)
+
+> **Version**: V1.0 (2026-08-15, refined from the Xinghe Plan V8.1)
+> **Author**: Liang Jizhou (16)
+> **One-liner**: if you designed a school from zero, what should education look like? Academic and craft tracks with **absolute resource parity** — ability certification replaces exam ranking.
+> **Nature**: open design document
+
+---
+
+## 0. The problem
+
+Current education has two chronic failures: one path for everyone (exam-only screening), and "vocational = second-class" (unequal resources). The Twin Tracks design answers both.
+
+## 1. The two tracks
+
+| | Academic Track (L-Track) | Craft Track (T-Track) |
+|---|---|---|
+| Content | Mathematics, physics, chemistry, biology, history, geography, politics, languages, computer science, frontier interdisciplinary subjects | Precision welding, CNC machining, industrial robot maintenance, PV installation and maintenance, medical-equipment repair, culinary and food engineering, building finishing, automotive/aircraft maintenance, cybersecurity operations, store operations, emergency rescue and firefighting |
+| Certification | Modular ability badges (L1–L6) | Modular craft badges (T1–T6) |
+| Resources | 20-student classes, equal equipment, equal faculty pay, no uniform/badge differentiation | Identical |
+
+**Cross-track**: from L3/T3 onward, course selection needs no prerequisite credentials — only capability certification. Completing a dual-track fusion project grants StarBridge Certification.
+
+## 2. What replaces exams
+
+- **Star Badges**: modular certification, test anytime; written + practical + oral (Feynman-style).
+- **Transitions**: 30 badges (elementary→junior), 50 (junior→high), 80 + one cross-disciplinary project (high→university).
+- **Talent routing** (if built): ability tags, not scores — cognition-type labels, dynamic mastered/weak-zone tags, Error-Fingerprint library. A "digital Strong-Foundation Program" channel that *complements* the gaokao, never replaces it.
+
+## 3. The charter iron line
+
+One fundamental law: "Ensure the safety of yourself and others, break no law, observe basic public morality." Everything else — hairstyle, dress, schedule, whether to attend class — is free. Quietly leaving a class per etiquette is not an absence.
+
+## 4. Life education (three compulsory courses)
+
+Death education (write a letter to your future self, opened in twenty years), love education (how to express and how to decline without humiliation), sex education (graded by age, consent as legal and moral boundary).
+
+---
+
+> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
