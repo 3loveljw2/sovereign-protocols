@@ -116,3 +116,39 @@ CSG 协议中「依赖可检测、可分级、可熔断」的原则，其认识�
 ---
 
 *本文档为 CSG 认知主权守护协议的哲学附录（V1.1，2026-08-17）。案例事实来源：法庭解封文件报道（2026-02 首次披露、2026-07 发酵）、百度百科「巴拿马项目」、21 世纪经济报道/搜狐深度稿、Nature 2024 模型塌缩研究、斯坦福 2026 AI 指数报告、Epoch AI 数据预测。*
+
+---
+
+# The Panama Plan and the Verification Right Thesis (English Version)
+
+> **Version**: V1.0 (2026-08-15)
+> **Author**: Liang Jizhou (16)
+> **Origin**: inspired by the 2026 Panama Plan case — a system crash triggered by blind trust in AI conclusions and a missing root-cause review, prompting this thesis: without verification, cognition is not yours.
+
+---
+
+## 1. The thesis in three sentences
+
+1. **The credibility of knowledge equals its external verifiability.** What can't be re-checked can't be relied on.
+2. **Cognitive sovereignty is the right to retain the ability to re-check** — the root capability on which decision sovereignty rests.
+3. **Loss of verification ability leads to outsourcing of cognition**, and outsourcing of cognition leads to system-level collapse.
+
+## 2. Why verification is the root capability
+
+- **The AI-hallucination era amplifies unverifiable conclusions** — the cost of blind trust keeps rising.
+- **Every delegation of verification is a partial transfer of decision sovereignty.**
+- **The verification right cannot be purchased back** — once the ability atrophies, no tool restores it; it must be exercised continuously.
+
+## 3. From right to protocol
+
+- Tool-level: external-verification interfaces are a *first-class requirement*, not an optional feature (every conclusion carries its check path).
+- Organization-level: conclusions must carry "traceable basis + check path"; decisions that skip verification leave an audit trail.
+- Education-level: teach the verification method itself, not just conclusions — the Trace-and-Dig method (conclusion → source → mechanism → root cause → actionable) is the executable form of this right.
+
+## 4. Closing
+
+This thesis is the argumentative core of the CSG protocol. If you can't verify, you don't hold the cognition — no matter how convenient the answer feels.
+
+---
+
+> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
