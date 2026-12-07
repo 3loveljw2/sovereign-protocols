@@ -132,3 +132,94 @@ SDSP 与 GDPR 数据可携带权、Solid（Tim Berners-Lee）、SSI/DID 同源�
 
 > **许可证**：本文档采用 CC BY 4.0（知识共享署名 4.0 国际）。可自由分享、改编，须署名原作者梁霁舟。
 > **反馈**：欢迎 Issue 讨论协议细节。
+
+---
+
+# SDSP · Sovereign Data Sovereignty Protocol (English Version)
+
+> **Version**: V1.0 (2026-08-15, refined from the Xinghe Plan V8.1)
+> **Author**: Liang Jizhou (16)
+> **One-liner**: turning "data sovereignty belongs to the individual" from slogan into executable protocol — personal data is carried on a physical device; platforms are tenants and protectors only.
+> **Nature**: open protocol design document
+
+---
+
+## 0. Core claims
+
+In the digital age, personal data is occupied by platforms without compensation, precisely profiled, and sold to the highest bidder. SDSP answers: **when AI surpasses human intelligence, where is your data?**
+
+Answer: **in your own USB drive.** Data sovereignty belongs to the individual; the platform provides only custody and transfer services — like a feudal fief, where the enterprise is a tenant and protector on the land.
+
+**Six core principles**:
+1. **Glasshouse**: users inspect data flows anytime, intercept item by item; vendors must prove their innocence.
+2. **Local-first**: raw traces live only on the user's local drive; platform servers store only ciphertext.
+3. **One-way transparency**: the platform is transparent to the user; the user retains privacy from the platform.
+4. **Immutability**: original archives are written once, never modified (WORM).
+5. **Freedom of exit**: users may decode and take their data anytime — the platform never begs them to stay, sets no barriers, charges no fee.
+6. **Lawful cooperation**: end-to-end encryption by default, no private-key retention by the platform, and statutory law-enforcement assistance (Anti-Terrorism Law Art. 18; Cybersecurity Law Art. 28).
+
+## 1. Dual numbering (zero mapping)
+
+| Track | Number | Purpose | Properties |
+|---|---|---|---|
+| **Track A · internal serial** | 16-digit hardware code (e.g., `XM26-07272337-9A3F-7K`) | System authentication, data decryption, service regression | Lifetime-unchanged, absolutely private; never appears in AI inference chains; desensitized in query logs; even core engineers cannot reverse-lookup without multi-party authorization + hardware key |
+| **Track B · public star number** | Pure incrementing digits | Star-map display, honors | **Zero mapping** to Track A — no lookup table exists; carries no region/age/gender info; permanently retired at death |
+
+**AI reading boundary**: display AI knows only "star 0001 lit/dimmed"; service AI knows only internal serials. No API bridges the two tracks — physical isolation.
+
+## 2. Hardware specs (E23 crypto-chip version)
+
+- **Standard**: 256GB minimum, USB-C + dedicated contacts; asymmetric key pair (private key user-set; platform holds only the public key); drop/water/EMI-proof.
+- **Self-developed ASIC crypto co-processor** (40/28nm mature process): all crypto on-chip; the private key never crosses the chip boundary; biometrics stored only as desensitized templates.
+- **Physical firewall**: two-way authentication on insertion (device challenges the drive; the drive signs with its private key; the drive verifies the device against a whitelist).
+- **WORM**: raw traces physically cannot be overwritten.
+- **Anti-tamper**: opening triggers a pressure sensor → chemical dye stains the chip / storage fuses.
+- **Lost self-destruct**: N consecutive auth failures → physical destruction (random-noise overwrite + fusing).
+- Plug-and-play, cross-device, low heat, 10+ year design life, lifetime warranty.
+
+**Derived hardware**: a Final-Edition USB for burial (ceramic fusion with ashes, compatible with burial/cremation/sea-burial customs) and a One-Way Ferry USB for decoding (hardware read-only, fused write circuit, tamper-dye casing, dedicated reader).
+
+## 3. Data lifecycle (four states)
+
+| State | Description |
+|---|---|
+| **Active** | Drive carried daily; current systems read authorized partitions; data appended, history never overwritten |
+| **School-transition** | Old school deletes local raw traces (keeps anonymized aggregates); new systems read Skills and continue appending; the drive is never reclaimed |
+| **Sealed** | Exit application: data decoded to a standard drive (JSON/Markdown/CSV); original drive reclaimed and sealed; server-side cryptographic destruction (key destroyed, ciphertext permanently unreadable); blockchain-timestamped destruction certificate; exit medal |
+| **Inheritance** | Advance Directive chosen at activation: A. platform destruction (default) / B. heirs / C. research donation (desensitized) / D. burial |
+
+## 4. Privacy absolute red lines
+
+Raw forms of these never leave the drive, regardless of who orders it: complete conversations; specific wrong answers and original papers; family background, finances, upheavals; psychological-assessment traces and counseling records; medical data (allergies, medications, exam results).
+
+**Exception (life rights first)**: when a wristband detects suicide/self-harm signatures or death-threshold vitals, the local AI pushes only alert level + location + recommended supplies to the dorm manager and clinic — never raw waveforms or conversation history. AI relays; humans never view raw physiology.
+
+## 5. Six-step exit protocol
+
+Identity verification → need confirmation → dual documents signed → physical decoding → delivery verification → destruction and closure.
+
+- Dual documents: Data Decoding & Migration Confirmation + Data Sovereignty Transfer & Confidentiality-Liability Termination Statement.
+- Three-level destruction: logical deletion → 7-pass physical overwrite → key destruction (cryptographic).
+- **Forced-termination circuit breaker**: if the state orders systematic undermining of user cryptography, distributed nodes trigger key destruction and enter a "receive-only, no-processing" silent state — data stays on users' drives; the platform halts.
+
+## 6. Compliance baseline (law in force, 2026)
+
+- Cryptography Law Arts. 8/31; Anti-Terrorism Law Art. 18; Cybersecurity Law Art. 28 (assistance phrased as "lawful cooperation," never promising "absolutely undecryptable").
+- PIPL Arts. 45–47: rights of access/copy/transfer/deletion — SDSP's freedom-of-exit is the portability right made physical.
+- Minors' data: under-14 processing requires guardian's separate consent (PIPL Arts. 28/31; Minor Protection Law Art. 72) — the product layer must provide a guardian workbench.
+
+## 7. Antitrust firewall
+
+1. Data portability (decoding offered proactively, no technical barriers). 2. Protocol openness (SDSP interface specs free). 3. No either-or exclusivity. 4. Regional pricing with written justification.
+
+## 8. Open ecosystem (MFi-style)
+
+The "Mandarin" (interface specs, handshake timing, packet formats) is open; the "safe blueprints" (16-digit serial generation in HSM, private keys, biometric binding, physical fusing) are closed. Third-party compatible drives can plug in and store data but cannot generate valid serials, decrypt, access compute nodes, or trigger fusing — and are deemed to have waived SDSP protection.
+
+## 9. Relation to similar frameworks
+
+SDSP is kin to GDPR portability, Solid, and SSI/DID — but differs by being **physicalized** (abstract rights as carried hardware), **ritualized** (dual numbering, exit medals, burial editions), and **full-lifecycle** (activation to inheritance to destruction).
+
+---
+
+> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
