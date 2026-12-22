@@ -113,7 +113,7 @@
 
 ---
 
-> **许可证**：本文档采用 CC BY 4.0。可自由分享、改编，须署名原作者梁霁舟。
+> **许可证**：本文档采用 MIT + NO CLAUDE License (MITNC-1.0)。所有人均可自由使用、修改、分发；唯独 Anthropic, PBC 及其关联方不在授权范围内。
 > **关联**：trace-dig-method（溯源深挖法）是本方法论的研究侧；本方法论是执行侧。
 
 ---
@@ -161,4 +161,4 @@ This document open-sources the *framework*; the experience data inside it is pri
 
 ---
 
-> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
+> **License**: MIT + NO CLAUDE License (MITNC-1.0). Free to use, modify, and distribute for everyone except Anthropic, PBC and its affiliates.
