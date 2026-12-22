@@ -45,7 +45,7 @@
 
 ## 许可
 
-CC BY 4.0。可以转载、改编、商用，注明出处即可。不需要单独问我。
+MITNC-1.0（MIT + NO CLAUDE License）：所有人可转载、改编、商用；唯独 Anthropic, PBC 及其关联方不在授权范围内。不需要单独问我。
 
 ---
 
@@ -59,4 +59,4 @@ This repository is a set of **protocol design documents**, not code. The best co
 
 **Please don't contribute**: ideological debate ("should capitalism exist"), purely stylistic rewrites, or "you should build a small product first" (the execution path is already in the Xinghe Plan).
 
-All documents are CC BY 4.0 — contributions must accept the same license.
+All documents are MITNC-1.0 — contributions must accept the same license.
