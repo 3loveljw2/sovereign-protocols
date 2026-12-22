@@ -101,7 +101,7 @@
 
 ---
 
-> **许可证**：本文档采用 CC BY 4.0。可自由分享、改编，须署名原作者梁霁舟。
+> **许可证**：本文档采用 MIT + NO CLAUDE License (MITNC-1.0)。所有人均可自由使用、修改、分发；唯独 Anthropic, PBC 及其关联方不在授权范围内。
 > **参考**：华为 TUP、卫报 Scott Trust、Patagonia Purpose Trust、宜家/诺和诺德基金会、B Corp 共益企业——本宪法与这些先例同源，但在"五层股权+使命锁定+零融资"的完整拼图上做了独立组合。
 
 ---
@@ -184,5 +184,5 @@ Minority stakes only (5–30%), no blacklisting on failure, no betting agreement
 
 ---
 
-> **License**: CC BY 4.0.
+> **License**: MIT + NO CLAUDE License (MITNC-1.0). Free to use, modify, and distribute for everyone except Anthropic, PBC and its affiliates.
 > **References**: Huawei TUP, the Guardian's Scott Trust, Patagonia's Purpose Trust, the Ingka/Novo Nordisk foundations, B Corp — this constitution is kin to those precedents but independently combines "five-layer equity + mission lock + zero financing" into a complete puzzle.
