@@ -51,4 +51,4 @@ Key clauses are annotated against Chinese law as of 2026 (PIPL, Minors Protectio
 
 ## License
 
-[CC BY 4.0](LICENSE) — attribution required.
+[MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC.
