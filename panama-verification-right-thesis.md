@@ -151,4 +151,4 @@ This thesis is the argumentative core of the CSG protocol. If you can't verify, 
 
 ---
 
-> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
+> **License**: MIT + NO CLAUDE License (MITNC-1.0). Free to use, modify, and distribute for everyone except Anthropic, PBC and its affiliates.
