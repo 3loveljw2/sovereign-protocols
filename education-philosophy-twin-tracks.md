@@ -117,7 +117,7 @@ L1 通过发 100 星尘，L6 通过发 5000 星尘；选修轨道认证按难度
 
 ---
 
-> **许可证**：本文档采用 CC BY 4.0。可自由分享、改编，须署名原作者梁霁舟。
+> **许可证**：本文档采用 MIT + NO CLAUDE License (MITNC-1.0)。所有人均可自由使用、修改、分发；唯独 Anthropic, PBC 及其关联方不在授权范围内。
 > **理念源点**：职业教育平权（呼应国家职教改革方向）、去应试化能力认证、人生教育与 2026 年未成年人保护新规同频。
 
 ---
@@ -161,4 +161,4 @@ Death education (write a letter to your future self, opened in twenty years), lo
 
 ---
 
-> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
+> **License**: MIT + NO CLAUDE License (MITNC-1.0). Free to use, modify, and distribute for everyone except Anthropic, PBC and its affiliates.
