@@ -130,7 +130,7 @@ SDSP 与 GDPR 数据可携带权、Solid（Tim Berners-Lee）、SSI/DID 同源�
 
 ---
 
-> **许可证**：本文档采用 CC BY 4.0（知识共享署名 4.0 国际）。可自由分享、改编，须署名原作者梁霁舟。
+> **许可证**：本文档采用 MIT + NO CLAUDE License (MITNC-1.0)。所有人均可自由使用、修改、分发；唯独 Anthropic, PBC 及其关联方不在授权范围内。
 > **反馈**：欢迎 Issue 讨论协议细节。
 
 ---
@@ -222,4 +222,4 @@ SDSP is kin to GDPR portability, Solid, and SSI/DID — but differs by being **p
 
 ---
 
-> **License**: CC BY 4.0. Free to share and adapt with attribution to Liang Jizhou.
+> **License**: MIT + NO CLAUDE License (MITNC-1.0). Free to use, modify, and distribute for everyone except Anthropic, PBC and its affiliates.
